@@ -1,4 +1,4 @@
-##Introduction
+Introduction \n
 A modern Microservices application built with .NET Aspire and Next.js, demonstrating a scalable Q&A platform architecture.
 Technologies used in this project
 <img width="1390" height="648" alt="image" src="https://github.com/user-attachments/assets/aec4af4b-ef28-4c14-b92a-4b739329b2d1" />
